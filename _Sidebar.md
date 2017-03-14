@@ -1,1 +1,1 @@
-- https://github.com/osPlanning/omx/wiki
+- [OMX Home](https://github.com/osPlanning/omx/wiki)
