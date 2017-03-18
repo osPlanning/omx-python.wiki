@@ -1,1 +1,0 @@
-- [OMX Home](https://github.com/osPlanning/omx/wiki)
